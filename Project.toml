@@ -1,0 +1,19 @@
+name = "ExaModelsAMPL"
+uuid = "42819d36-e23f-40b6-962a-c44be052ba68"
+authors = ["Sungho Shin <sushin@mit.edu> and contributors"]
+version = "0.1.0"
+
+[deps]
+ExaModels = "1037b233-b668-4ce9-9b63-f9f681f55dd2"
+
+[compat]
+ExaModels = "0.10, 0.11"
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+AmplNLReader = "77dd3d4c-cb1d-5e09-9340-85030ff7ba66"
+NLPModels = "a4795742-8479-5a88-8948-cc11e1c8c1a6"
+
+[targets]
+test = ["Test", "AmplNLReader", "NLPModels"]
