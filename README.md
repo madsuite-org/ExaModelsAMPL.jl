@@ -1,6 +1,6 @@
 # ExaModelsAMPL.jl
 
-Write an [ExaModels.jl](https://github.com/exanauts/ExaModels.jl) model to AMPL's
+Write an [ExaModels.jl](https://github.com/madsuite-org/ExaModels.jl) model to AMPL's
 `.nl` interchange format, so it can be consumed by any ASL-based tool (AMPL-compatible
 solvers, [AmplNLReader.jl](https://github.com/JuliaSmoothOptimizers/AmplNLReader.jl), ...)
 without building a JuMP model first.
